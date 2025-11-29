@@ -6,6 +6,7 @@
 <body style="font-family: Arial, sans-serif; background-color: #f5f6fa; text-align: center; padding: 50px;">
 
     <h1 style="color: #2c3e50;">Welcome to the Virtual Event Management Application</h1>
+    <h2>Your Manager G Rohan Rao</h2>
     <p style="font-size: 16px; color: #555;">
         Manage and attend online events with ease!
     </p>
